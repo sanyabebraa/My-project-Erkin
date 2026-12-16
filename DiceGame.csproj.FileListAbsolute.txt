@@ -1,0 +1,14 @@
+C:\Users\robki\documents\DiceGame\bin\Debug\net10.0\DiceGame.exe
+C:\Users\robki\documents\DiceGame\bin\Debug\net10.0\DiceGame.deps.json
+C:\Users\robki\documents\DiceGame\bin\Debug\net10.0\DiceGame.runtimeconfig.json
+C:\Users\robki\documents\DiceGame\bin\Debug\net10.0\DiceGame.dll
+C:\Users\robki\documents\DiceGame\bin\Debug\net10.0\DiceGame.pdb
+C:\Users\robki\documents\DiceGame\obj\Debug\net10.0\DiceGame.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\robki\documents\DiceGame\obj\Debug\net10.0\DiceGame.AssemblyInfoInputs.cache
+C:\Users\robki\documents\DiceGame\obj\Debug\net10.0\DiceGame.AssemblyInfo.cs
+C:\Users\robki\documents\DiceGame\obj\Debug\net10.0\DiceGame.csproj.CoreCompileInputs.cache
+C:\Users\robki\documents\DiceGame\obj\Debug\net10.0\DiceGame.dll
+C:\Users\robki\documents\DiceGame\obj\Debug\net10.0\refint\DiceGame.dll
+C:\Users\robki\documents\DiceGame\obj\Debug\net10.0\DiceGame.pdb
+C:\Users\robki\documents\DiceGame\obj\Debug\net10.0\DiceGame.genruntimeconfig.cache
+C:\Users\robki\documents\DiceGame\obj\Debug\net10.0\ref\DiceGame.dll
